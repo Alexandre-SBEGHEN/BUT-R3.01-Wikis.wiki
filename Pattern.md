@@ -2,24 +2,32 @@
 
 ## Définition
 
-Un **patron de conception** est une solution réutilisable et efficace à un problème récurrent de conception logicielle
+Un **patron de conception** est une solution réutilisable et efficace à un problème récurrent de conception logicielle.
+
+## À quoi ça sert ?
+
+- Réutiliser des solutions au lieu de tout réinventer 
+- Avoir un vocabulaire commun entre développeurs
+- Rendre le code plus facile à maintenir et à faire évoluer
 
 ## Famille de patron de conception
 
-En informatique il existe différentes familles de patron de conception, répondant chacune à des besoins différents.
+Il existe différentes familles de patron de conception, chacune avec des besoins différents.
 
-### Construction
-
-Ils déterminent de quelle manière on fait l'instanciation et la configuration des classes et des objets.
 
 ### Structuraux
 
 Ils déterminent de quelle manière on organise les classes d'un programme dans une structure plus large (séparant l'interface de l'implémentation).
 
+*Exemples :* **[[Composite]]**
+
 ### Comportementaux
 
 Ils déterminent de quelle manière on organise les objets pour que ceux-ci collaborent (distribution des responsabilités) et expliquent le fonctionnement des algorithmes impliqués.
 
+*Exemples :* **[[Strategy|Stratégie]]**.
 
+## Références
 
-
+- Gamma, Helm, Johnson, Vlissides. *Design Patterns : catalogue des modèles de conception réutilisables*
+- Éric Freeman, Elisabeth Freeman. *Design Patterns, tête la première*
