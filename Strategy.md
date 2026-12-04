@@ -6,11 +6,11 @@ La stratégie est un [**patron de conception**](https://github.com/Alexandre-SBE
 
 L'utilisation de ce patron apporte de la souplesse et une meilleure maintenabilité, mais elle augmente aussi le nombre de classes, ce qu'il convient de justifier.
 
-## Problème
+### Problème
 
 Nous avons une classe principale (le contexte) qui réalise un calcul pouvant se faire de plusieurs façons. À chaque nouvel algorithme, des conditions (`if` / `switch`) s'ajoutent dans cette classe, qui devient de plus en plus volumineuse, difficile à maintenir et à tester. La question est de savoir comment ajouter ou remplacer un algorithme sans avoir à modifier la classe principale à chaque fois.
 
-## Solution
+### Solution
 
 Une **interface** commune pour tous les algorithmes, et une classe **indépendante** par algorithme (les stratégies concrètes) qui implémente cette interface. Le contexte garde une référence vers une stratégie, et lui délègue le calcul. Il ne connaît que l'interface, ce qui permet de changer de stratégie à l'exécution.
 
