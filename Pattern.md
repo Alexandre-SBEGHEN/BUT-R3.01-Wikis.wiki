@@ -25,7 +25,7 @@ Ils déterminent de quelle manière on organise les classes d'un programme dans 
 
 Ils déterminent de quelle manière on organise les objets pour que ceux-ci collaborent (distribution des responsabilités) et expliquent le fonctionnement des algorithmes impliqués.
 
-*Exemples :* **[[Strategy|Stratégie]]**.
+*Exemples :* **[[Strategy]]**.
 
 ## Références
 
