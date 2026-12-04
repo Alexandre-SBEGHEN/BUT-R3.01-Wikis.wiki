@@ -77,3 +77,7 @@ public class Main {
 2. Freeman, Freeman, *Design Patterns, tête la première*
 3. [Refactoring.guru | Composite](https://refactoring.guru/fr/design-patterns/composite)
 
+## Voir aussi
+- [Patron de conception](Pattern)
+- [Stratégie](Strategy)
+
