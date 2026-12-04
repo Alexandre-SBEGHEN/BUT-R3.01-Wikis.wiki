@@ -2,7 +2,7 @@
 
 ## Présentation
 
-La stratégie est un [patron de conception](https://github.com/Alexandre-SBEGHEN/BUT-R3.01-Wikis/Pattern) comportemental qui permet de définir une famille d'algorithmes, de placer chacun dans une classe séparée et de les rendre interchangeables.
+La stratégie est un [**patron de conception**](https://github.com/Alexandre-SBEGHEN/BUT-R3.01-Wikis/Pattern) **comportemental** qui permet de définir une famille d'algorithmes, de placer chacun dans une classe séparée et de les rendre interchangeables.
 
 L'utilisation de ce patron apporte de la souplesse et une meilleure maintenabilité, mais elle augmente aussi le nombre de classes, ce qu'il convient de justifier.
 
@@ -12,15 +12,15 @@ Nous avons une classe principale (le contexte) qui réalise un calcul pouvant se
 
 ## Solution
 
-Une interface commune pour tous les algorithmes, et une classe indépendante par algorithme (les stratégies concrètes) qui implémente cette interface. Le contexte garde une référence vers une stratégie, et lui délègue le calcul. Il ne connaît que l'interface, ce qui permet de changer de stratégie à l'exécution.
+Une **interface** commune pour tous les algorithmes, et une classe **indépendante** par algorithme (les stratégies concrètes) qui implémente cette interface. Le contexte garde une référence vers une stratégie, et lui délègue le calcul. Il ne connaît que l'interface, ce qui permet de changer de stratégie à l'exécution.
 
 ## Quand l'utiliser
 
-Voici une liste non exhaustive de cas d'utilisation de la stratégie :
+Voici une liste **non exhaustive** de cas d'utilisation de la stratégie :
 
-* Calcul d'itinéraire : choisir entre le trajet le plus court, le plus rapide ou à vélo ;
-* Tri : trier une liste par nom, par date ou par prix ;
-* Paiement : régler une commande par carte, par virement ou par portefeuille électronique.
+* **Calcul d'itinéraire** : choisir entre le trajet le plus court, le plus rapide ou à vélo ;
+* **Tri** : trier une liste par nom, par date ou par prix ;
+* **Paiement** : régler une commande par carte, par virement ou par portefeuille électronique.
 
 ## Exemple
 
